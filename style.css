@@ -1,0 +1,97 @@
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+  color: #fff;
+}
+
+#bgVideo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1;
+  filter: brightness(0.4);
+}
+
+#loginContainer {
+  background: rgba(0,0,0,0.75);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 0 20px #0f0;
+  transform: translateY(-100vh);
+  animation: slideDown 1s forwards;
+}
+
+@keyframes slideDown {
+  to { transform: translateY(0); }
+}
+
+h2 {
+  margin-bottom: 25px;
+  color: #0f0;
+  text-shadow: 0 0 10px #0f0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+input[type=text], input[type=password] {
+  width: 90%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  font-size: 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 5px #0f0;
+}
+
+input[type=text]:focus, input[type=password]:focus {
+  box-shadow: 0 0 20px #0f0;
+  background: rgba(0,255,0,0.1);
+}
+
+button {
+  padding: 12px 25px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #0f0, #00ff88);
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #0f0;
+}
+
+button:hover {
+  box-shadow: 0 0 30px #0f0;
+  transform: scale(1.05);
+}
+
+/* Floating green particles animation */
+.particle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: #0f0;
+  border-radius: 50%;
+  animation: floatUp linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(100vh) scale(0.5); opacity: 0.7; }
+  100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+}
